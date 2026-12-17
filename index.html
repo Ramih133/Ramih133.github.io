@@ -26,13 +26,13 @@ section{padding:52px 0}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 12px}.su
 table{width:100%;border-collapse:collapse;margin:18px 0;overflow:hidden}th,td{padding:11px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--accent2)}td:last-child{font-weight:800;color:var(--accent)}
 .timeline{display:grid;gap:14px;margin-top:24px}.job{display:grid;grid-template-columns:220px 1fr;gap:20px;background:rgba(13,27,46,.75);border:1px solid var(--line);border-radius:18px;padding:20px}.job time{color:var(--gold);font-weight:750}.job h3{margin:0}.job p{color:var(--muted);margin-bottom:0}
 .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.skill{padding:8px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:#dbeafe}
-.contact{background:linear-gradient(135deg,#0f766e,#1d4ed8);border-radius:26px;padding:34px;margin-bottom:60px}.contact p{color:#e0f2fe;max-width:760px}
+video{width:100%;border-radius:18px;border:1px solid var(--line);background:#000;margin:18px 0}.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}.contact{background:linear-gradient(135deg,#0f766e,#1d4ed8);border-radius:26px;padding:34px;margin-bottom:60px}.contact p{color:#e0f2fe;max-width:760px}
 footer{border-top:1px solid var(--line);color:var(--muted);padding:24px 0 40px}
-@media(max-width:760px){.stats,.grid{grid-template-columns:1fr}.job{grid-template-columns:1fr}.links{display:none}.hero{padding-top:54px}}
+@media(max-width:760px){.stats,.grid,.video-grid{grid-template-columns:1fr}.job{grid-template-columns:1fr}.links{display:none}.hero{padding-top:54px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#top">Rami Joukhaji</a><div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="https://github.com/Ramih133">GitHub</a><a href="https://www.linkedin.com/in/rami-joukhaji-30ab9821b">LinkedIn</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><a class="logo" href="#top">Rami Joukhaji</a><div class="links"><a href="#projects">Projects</a><a href="#videos">Videos</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="https://github.com/Ramih133">GitHub</a><a href="https://www.linkedin.com/in/rami-joukhaji-30ab9821b">LinkedIn</a><a href="#contact">Contact</a></div></div></nav>
 <main id="top" class="wrap">
 <header class="hero">
 <div class="eyebrow">London, Ontario | Open to entry level AI and ECE roles</div>
@@ -49,10 +49,10 @@ footer{border-top:1px solid var(--line);color:var(--muted);padding:24px 0 40px}
 
 <section id="projects">
 <h2>Featured project</h2>
-<p class="sub">My strongest proof of work is a complete AI product, not only a notebook. It has a web app, live transcription, model fine tuning, evaluation data and measured improvement.</p>
+<p class="sub">My role in this capstone focused on the AI features. I worked on transcription, semantic matching, missed content detection, model fine tuning and measured evaluation.</p>
 <article class="feature">
 <h3>Note AI: AI Note Taking Assistant</h3>
-<p>Finds what is missing from a student lecture notes. It transcribes lectures, compares the transcript and slides against the notes with a fine tuned sentence transformer, and flags important content the notes do not cover. Students can review missed points, coverage scores, recaps, definitions, quizzes, flashcards and exam focused key terms.</p>
+<p>Finds what is missing from student lecture notes. The AI features transcribe lectures, compare transcript and slide content against notes with a fine tuned sentence transformer, and flag important content the notes do not cover with timestamps for review.</p>
 <div><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">faster-whisper</span><span class="tag">Sentence Transformers</span><span class="tag">OCR</span><span class="tag">Qwen2.5</span><span class="tag">NLP</span></div>
 <table><thead><tr><th>Metric on 61 held out lectures</th><th>Base MiniLM</th><th>Fine tuned</th></tr></thead><tbody>
 <tr><td>Accuracy at 1</td><td>77.0%</td><td>89.1%</td></tr>
@@ -67,11 +67,19 @@ footer{border-top:1px solid var(--line);color:var(--muted);padding:24px 0 40px}
 <article class="card"><h3>CodeVerse Arcade</h3><p>A gamified online coding education platform in development. Students complete structured missions, earn XP and unlock new areas of a persistent world they build as they master each concept. An AI mentor gives hints instead of immediate answers.</p><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">AI in Education</span><span class="tag">Product Development</span></article>
 <article class="card"><h3>Machine Learning Model Comparison</h3><p>Built a Python pipeline to clean and validate roughly 5,000 records, then trained and compared six machine learning models using confusion matrices, ROC curves and precision recall analysis.</p><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">scikit-learn</span><span class="tag">Model Evaluation</span></article>
 <article class="card"><h3>PyTorch CNN Image Classification</h3><p>Built a convolutional neural network image classification tool in PyTorch with a Python interface and external AI model integration, using Git and GitHub for version control.</p><span class="tag">PyTorch</span><span class="tag">Deep Learning</span><span class="tag">Computer Vision</span></article>
-<article class="card"><h3>Automated Temperature Control</h3><p>Led software development for a low cost home temperature regulation prototype. Arduino master and remote devices communicate over 433 MHz RF, read temperature conditions and decide whether vents should open or close in heating and cooling modes.</p><span class="tag">Arduino</span><span class="tag">C</span><span class="tag">Embedded Systems</span><span class="tag">Sensors</span><p><a href="https://github.com/Ramih133/CapestoneProject">View on GitHub</a></p></article>
-<article class="card"><h3>Logisim Multiplier and Divider</h3><p>Designed and tested digital circuits for parallel and Wallace tree unsigned multiplication and restoring division, verified against built in Logisim components with counters and stabilization registers.</p><span class="tag">Digital Logic</span><span class="tag">Computer Architecture</span><span class="tag">Logisim Evolution</span><p><a href="https://github.com/Ramih133/multiplierdividerlogisim">View on GitHub</a></p></article>
+<article class="card"><h3>Automated Temperature Control</h3><p>Led software development for a low cost home temperature regulation prototype. Arduino master and remote devices communicate over 433 MHz RF, read temperature conditions and decide whether vents should open or close in heating and cooling modes.</p><span class="tag">Arduino</span><span class="tag">C</span><span class="tag">Embedded Systems</span><span class="tag">Sensors</span><p><a href="https://github.com/Ramih133/automated-temperature-control">View on GitHub</a></p></article>
+<article class="card"><h3>Logisim Multiplier and Divider</h3><p>Designed and tested digital circuits for parallel and Wallace tree unsigned multiplication and restoring division, verified against built in Logisim components with counters and stabilization registers.</p><span class="tag">Digital Logic</span><span class="tag">Computer Architecture</span><span class="tag">Logisim Evolution</span><p><a href="https://github.com/Ramih133/logisim-multiplier-divider">View on GitHub</a></p></article>
 <article class="card"><h3>Why I stand out</h3><p>Most early career AI candidates can show a model. I can also show the engineering system around it, explain it to beginners, and connect it to a real learning problem. Teaching Python and coding has made user clarity part of how I build.</p><span class="tag">Engineering</span><span class="tag">AI Products</span><span class="tag">Teaching</span><span class="tag">Communication</span></article>
 </div>
 </section>
+
+<section id="videos"><h2>Project video walkthroughs</h2><p class="sub">Short narrated walkthroughs with captions. Each video explains the problem, method, measured result and current limit.</p>
+<div class="video-grid">
+<article class="card"><h3>Power Quality AI</h3><video controls preload="metadata" poster="videos/power-quality-poster.jpg"><source src="videos/power-quality-ai-walkthrough.mp4" type="video/mp4"></video><p>Classifies seven simulated voltage disturbances using RMS, harmonic, FFT and envelope features. Held out accuracy was 99.68%.</p><p><a href="https://github.com/Ramih133/power-quality-ai">View code on GitHub</a></p></article>
+<article class="card"><h3>Motor Fault AI</h3><video controls preload="metadata" poster="videos/motor-fault-poster.jpg"><source src="videos/motor-fault-ai-walkthrough.mp4" type="video/mp4"></video><p>Uses motor current signature analysis and fault frequency sidebands to classify five simulated conditions. Held out accuracy was 99.78%.</p><p><a href="https://github.com/Ramih133/motor-fault-ai">View code on GitHub</a></p></article>
+<article class="card"><h3>Battery SOC AI</h3><video controls preload="metadata" poster="videos/battery-soc-poster.jpg"><source src="videos/battery-soc-ai-walkthrough.mp4" type="video/mp4"></video><p>Combines a Thevenin equivalent circuit model, Extended Kalman Filter and learned residual correction. Held out RMSE improved by 34.8% on simulated cycles.</p><p><a href="https://github.com/Ramih133/battery-soc-ai">View code on GitHub</a></p></article>
+<article class="card"><h3>Note AI</h3><p>A real app walkthrough focused on my AI features is being prepared. It will show transcription, semantic matching, missed content detection and the measured model improvement.</p><p><a href="https://github.com/Ramih133/Note_Taking_Assitant_Capestone">View the capstone repository</a></p></article>
+</div></section>
 
 <section id="experience"><h2>Experience and education</h2>
 <div class="timeline">
